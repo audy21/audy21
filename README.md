@@ -1,76 +1,44 @@
-# Hello, I'm Audy
+### Hey, I'm Audy
 
-### IT Product Management (AI Native) | AI Agents & Product Strategy | Technical Writer | UX Writer
- 
-📍 **Location**: Jakarta, Indonesia  
+PM with 5+ years behind me. Now I'm grinding into AI Engineering — building RAG pipelines, agents, and multimodal apps from scratch.
 
-✉️ **Email**: [audy20.work@gmail.com](mailto:audy20.work@gmail.com) 
+Product background: I write PRDs engineers don't come back to question, ERDs that map directly to what gets built, and UAT scenarios that catch issues before users do. The highlight so far? Brought my engineering team onto Claude Code, built skill agents (MCP + CLI) for refactoring, UI slicing, and feature work. Cycle time dropped 63% task-for-task — stuff that would've taken 8+ sprints shipped in 3.
 
-💼 **LinkedIn**: [Audy's LinkedIn](https://linkedin.com/in/audyml)  
+Full PM/PO portfolio [over here](https://bit.ly/audy-portfolios).
 
 ---
 
-## About Me
+#### What I'm building right now
+**[AI Engineer Portfolio](https://github.com/audy21/ai-engineer-portfolio)** — 6 projects in 2 weeks. Started with a CLI chatbot, worked through prompt engineering, RAG, ReAct agents, multimodal dashboards, all the way to a FastAPI server. Stack: Streamlit, Ollama, ChromaDB, Docker.
 
-Recent transitioning from UX/Technical Writer into the field of Data Science, with a keen interest in Machine Learning and Generative AI.
-My journey involves hands-on projects that bridge theory and real-world applications, aiming to solve complex problems through data-driven solutions.
+#### What I've shipped on my previous company
+- Built an end-to-end booking flow (search → checkout → payment) in 3 sprints. Should've been 8+.
+- Automated refactoring, UI slicing, and feature dev with MCP + CLI agents. 63% faster, task-for-task.
+- Owned product language and interaction logic for a CPaaS platform — Chatbot AI, Blast, and API products.
+- A/B tested onboarding for 6k+ advertisers. 20% lift in task completion.
 
----
+#### Pinned
+| AI & Data | Product & Writing |
+|-----------|-------------------|
+| [AI Engineer Portfolio](https://github.com/audy21/ai-engineer-portfolio) | [Technical Writing 2026](https://github.com/audy21/technical-writing-2026) |
+| [ML Playground](https://github.com/audy21/machine-learning-exploratory) | [Tech Writer Portfolio](https://github.com/audy21/technicalwriter-exploratory) |
+| [Data Projects](https://github.com/audy21/data-exploratory-portfolio) | [SQL Explorations](https://github.com/audy21/sql-exploratory) |
 
-## Featured Projects
+#### Certifications
+| Project Management | Data & AI | UX & Writing |
+|-------------------|-----------|--------------|
+| IBM IT PM | SQL Associate | UX Writer (UXCell) |
+| IBM PM | Data Science Associate | Adv UX Design (IDF) |
+| GenAI for PMs (PMI) | ML (DataCamp) | |
+| Google PM | | |
 
-### Data Science & Machine Learning
-- [**Advanced Visualizations**](https://github.com/audy21/data-exploratory-portfolio): Showcasing advanced data visualization techniques from recent practices.
-- [**Machine Learning Playground**](https://github.com/audy21/machine-learning-exploratory): Experiments and projects to deepen my understanding of machine learning concepts.
-- [**SQL Explorations**](https://github.com/audy21/sql-exploratory): Projects focusing on SQL to strengthen my data querying capabilities.
-
-### Technical Writing
-- [**Technical Writing Portfolio**](https://github.com/audy21/technicalwriter-exploratory): Comprehensive collection of technical documentation samples across various domains including banking, healthcare, e-commerce, and DevOps platforms.
-
----
-
-## Technical Skills
-
-**Languages**  
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-
-**Libraries & Frameworks**  
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-0064a5?style=for-the-badge&logo=matplotlib&logoColor=white)
-![Seaborn](https://img.shields.io/badge/Seaborn-43B02A?style=for-the-badge&logo=python&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-
-**Platforms & Tools**  
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-
-
-**Areas of Interest:**  
-- Data Analysis & Visualization  
-- Machine Learning  
-- Generative AI  
-- Statistical Modeling
+#### What I work with
+| AI & Data | Engineering | Product |
+|-----------|-------|---------|
+| Python, Streamlit | Docker | Jira, Confluence |
+| Ollama, ChromaDB | PostgreSQL | Figma |
+| FastAPI, SQL | Git | Claude Code (MCP + CLI) |
 
 ---
 
-## Education
-
-- **Undergraduate System Information Student** – BINUS University (2022 - Recent)
-
-## Certifications
-
-- **DataCamp:** Data Science Associate Certification, SQL Associate Certification, Machine Learning in Python, Data Scientist in Python
-- **Coursera:** Data Analytics Specialization - Google
-- **Codecademy:** Front-End Engineer Specialization
-
----
-
-## Let's Connect
-
-I'm open to collaboration and eager to contribute to projects in Data Science and Machine Learning. Let's connect and explore opportunities to work together!
+📍 Jakarta, Indonesia | 📧 audy20.work@gmail.com | 💼 [LinkedIn](https://linkedin.com/in/audyml)
