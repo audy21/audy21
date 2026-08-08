@@ -8,7 +8,7 @@ PM/PO portfolio [over here](https://bit.ly/audy-portfolios).
 
 ---
 
-#### What I've shipped
+#### Previously shipped
 - Full booking flow (search → checkout → payment) in 3 sprints. Should've been 8+.
 - Automated refactoring, UI slicing, and feature dev with MCP + CLI agents. 63% faster, task-for-task.
 - Product language and interaction logic for a CPaaS platform — Chatbot AI, Blast, and API products.
@@ -23,12 +23,14 @@ PM/PO portfolio [over here](https://bit.ly/audy-portfolios).
 
 Stack: Python, Streamlit, Ollama, ChromaDB, LangChain, LangGraph, FastAPI, DeepSeek, Docker
 
+**[AI API Hub](https://github.com/audy21/final-projects)** — CPaaS for AI: 5 endpoints (chat, RAG, extract, agent), API key auth, rate limiting, Streamlit developer portal. FastAPI, LangChain, LangGraph, DeepSeek, ChromaDB.
+
 #### Pinned
 | AI & Data | Product & Writing |
 |-----------|-------------------|
-| [AI Engineer Portfolio](https://github.com/audy21/ai-engineer-portfolio) | [Technical Writing 2026](https://github.com/audy21/technical-writing-2026) |
-| [ML Playground](https://github.com/audy21/machine-learning-exploratory) | [Tech Writer Portfolio](https://github.com/audy21/technicalwriter-exploratory) |
-| [Data Projects](https://github.com/audy21/data-exploratory-portfolio) | [SQL Explorations](https://github.com/audy21/sql-exploratory) |
+| [AI API Hub](https://github.com/audy21/final-projects) | [Technical Writing 2026](https://github.com/audy21/technical-writing-2026) |
+| [AI Engineer Portfolio](https://github.com/audy21/ai-engineer-portfolio) | [Tech Writer Portfolio](https://github.com/audy21/technicalwriter-exploratory) |
+| [ML Playground](https://github.com/audy21/machine-learning-exploratory) | [Data Projects](https://github.com/audy21/data-exploratory-portfolio) |
 
 #### Certifications
 | Project Management | Data & AI | UX & Writing |
