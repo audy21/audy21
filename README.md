@@ -1,53 +1,60 @@
-### Hey, I'm Audy
+# Audi Muhammad Lanta
+## Product Manager & AI Engineer
 
-5+ years in product. Now grinding into AI Engineering — building RAG pipelines, agents, and multimodal apps from scratch.
+I build AI systems and manage product execution. I have 5+ years of product management experience. I currently design RAG pipelines, agents, and multimodal applications.
 
-I write PRDs engineers don't come back to question, ERDs that map directly to what gets built, and UAT scenarios that catch issues before users do. Brought my engineering team onto Claude Code, built skill agents (MCP + CLI) for refactoring, UI slicing, and feature work. Cycle time dropped 63% task-for-task. Something that would've taken 8+ sprints shipped in 3.
+My engineering teams do not guess what to build. I write clear PRDs. I map ERDs to the final architecture. I design UAT scenarios to catch errors before release.
 
-PM/PO portfolio [over here](https://bit.ly/audy-portfolios).
+I introduced Claude Code and MCP skill agents to my previous engineering team. We reduced cycle time by 63 percent task-for-task. We delivered an 8-sprint project in 3 sprints.
 
----
+[PM/PO Portfolio](https://bit.ly/audy-portfolios)
 
-#### Previously shipped
-- Full booking flow (search → checkout → payment) in 3 sprints. Should've been 8+.
-- Automated refactoring, UI slicing, and feature dev with MCP + CLI agents. 63% faster, task-for-task.
-- Product language and interaction logic for a CPaaS platform — Chatbot AI, Blast, and API products.
-- A/B tested onboarding for 6k+ advertisers. 20% lift in task completion.
+## Proven Impact
+- Shipped a complete booking flow from search to payment in 3 sprints instead of 8.
+- Automated refactoring and UI slicing with MCP and CLI agents.
+- Designed product language and interaction logic for a CPaaS platform.
+- Ran A/B tests for advertiser onboarding. Achieved a 20 percent lift in task completion for 6000+ users.
 
-#### What I'm building
-**[AI Engineer Portfolio](https://github.com/audy21/ai-engineer-portfolio)** — 19 projects across 3 levels. Built from scratch, no tutorials.
+## Current Projects
 
-- **Level 1 — Fundamentals:** CLI chatbot, prompt engineering, RAG pipeline, ReAct agents, multimodal dashboard, FastAPI server
-- **Level 2 — Production RAG:** LangChain, Instructor structured output, hybrid search (BM25 + semantic), cross-encoder reranking, LLM-as-Judge evaluation
-- **Level 3 — Advanced Agents:** LangGraph stateful agents, multi-agent (researcher + writer), streaming trace monitoring, research dashboard capstone with DeepSeek + DuckDuckGo
+### [AI Engineer Portfolio](https://github.com/audy21/ai-engineer-portfolio)
+19 custom projects built without tutorials.
+- Level 1: CLI chatbots, prompt engineering, RAG pipelines, ReAct agents, FastAPI servers.
+- Level 2: Production RAG, hybrid search, cross-encoder reranking, LLM-as-Judge evaluation.
+- Level 3: Stateful agents via LangGraph, multi-agent systems, streaming trace monitoring.
 
-Stack: Python, Streamlit, Ollama, ChromaDB, LangChain, LangGraph, FastAPI, DeepSeek, Docker
+### [AI API Hub](https://github.com/audy21/final-projects)
+A CPaaS for AI integration. Features 5 endpoints, API key authentication, rate limiting, and a Streamlit developer portal.
 
-**[AI API Hub](https://github.com/audy21/final-projects)** — CPaaS for AI: 5 endpoints (chat, RAG, extract, agent), API key auth, rate limiting, Streamlit developer portal. FastAPI, LangChain, LangGraph, DeepSeek, ChromaDB.
+## Core Competencies
 
-#### Pinned
-| AI & Data | Product & Writing |
-|-----------|-------------------|
-| [AI API Hub](https://github.com/audy21/final-projects) | [Technical Writing 2026](https://github.com/audy21/technical-writing-2026) |
-| [AI Engineer Portfolio](https://github.com/audy21/ai-engineer-portfolio) | [Tech Writer Portfolio](https://github.com/audy21/technicalwriter-exploratory) |
-| [ML Playground](https://github.com/audy21/machine-learning-exploratory) | [Data Projects](https://github.com/audy21/data-exploratory-portfolio) |
+### Tools & Stack
+- **AI & Data:** Python, Streamlit, Ollama, ChromaDB, FastAPI, SQL, LangChain, LangGraph.
+- **Engineering:** Docker, PostgreSQL, Git, DeepSeek.
+- **Product:** Jira, Confluence, Figma, Claude Code.
 
-#### Certifications
-| Project Management | Data & AI | UX & Writing |
-|-------------------|-----------|--------------|
-| IBM IT PM | SQL Associate | UX Writer (UXCell) |
-| IBM PM | Data Science Associate | Adv UX Design (IDF) |
-| GenAI for PMs (PMI) | ML (DataCamp) | |
-| Google PM | | |
+### Certifications
+- **Project Management:** IBM IT PM, IBM PM, GenAI for PMs, Google PM.
+- **Data & AI:** SQL Associate, Data Science Associate, ML.
+- **UX & Writing:** UX Writer, Advanced UX Design.
 
-#### What I work with
-| AI & Data | Engineering | Product |
-|-----------|-------|---------|
-| Python, Streamlit | Docker | Jira, Confluence |
-| Ollama, ChromaDB | PostgreSQL | Figma |
-| FastAPI, SQL | Git | Claude Code (MCP + CLI) |
-| LangChain, LangGraph | DeepSeek | |
+## Connect
+- **Location:** Jakarta, Indonesia
+- **Email:** [audy20.work@gmail.com](mailto:audy20.work@gmail.com)
+- **LinkedIn:** [linkedin.com/in/audyml](https://linkedin.com/in/audyml)
 
----
+<details>
+  <summary>
+    <h2>
+      <span>Activity Data</span>
+    </h2>
+  </summary>
 
-**Jakarta** · [email](mailto:audy20.work@gmail.com) · [LinkedIn](https://linkedin.com/in/audyml) · [portfolio](https://bit.ly/audy-portfolios)
+  <br>
+
+  <div align="center">
+    <img align="center" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=audy21&theme=omni" height="150" alt="Profile Details" />
+    &nbsp;&nbsp;
+    <img height="150" align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=audy21&title_color=ff78c4&text_color=e5f7ef&icon_color=526777&hide_border=true&bg_color=181621&langs_count=5" alt="Top Languages" />
+  </div>
+</details>
