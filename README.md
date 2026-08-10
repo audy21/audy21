@@ -29,9 +29,31 @@ A CPaaS for AI integration. Features 5 endpoints, API key authentication, rate l
 ## Core Competencies
 
 ### Tools & Stack
-- **AI & Data:** Python, Streamlit, Ollama, ChromaDB, FastAPI, SQL, LangChain, LangGraph.
-- **Engineering:** Docker, PostgreSQL, Git, DeepSeek.
-- **Product:** Jira, Confluence, Figma, Claude Code.
+
+**AI & Data**<br>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" />
+<img src="https://img.shields.io/badge/Ollama-FFFFFF?style=for-the-badge&logo=ollama&logoColor=black" alt="Ollama" />
+<img src="https://img.shields.io/badge/ChromaDB-FF6F00?style=for-the-badge" alt="ChromaDB" />
+<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge" alt="LangChain" />
+<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge" alt="LangGraph" />
+<br><br>
+
+**Engineering**<br>
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+<img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+<img src="https://img.shields.io/badge/DeepSeek-4D62B1?style=for-the-badge" alt="DeepSeek" />
+<br><br>
+
+**Product**<br>
+<img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" alt="Jira" />
+<img src="https://img.shields.io/badge/Confluence-172B4D?style=for-the-badge&logo=confluence&logoColor=white" alt="Confluence" />
+<img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
+<img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge" alt="Claude Code" />
+<br><br>
 
 ### Certifications
 - **Project Management:** IBM IT PM, IBM PM, GenAI for PMs, Google PM.
@@ -54,7 +76,5 @@ A CPaaS for AI integration. Features 5 endpoints, API key authentication, rate l
 
   <div align="center">
     <img align="center" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=audy21&theme=omni" height="150" alt="Profile Details" />
-    &nbsp;&nbsp;
-    <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=audy21&layout=compact&title_color=ff78c4&text_color=e5f7ef&icon_color=526777&hide_border=true&bg_color=181621&langs_count=5" height="150" alt="Top Languages" />
   </div>
 </details>
