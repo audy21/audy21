@@ -55,6 +55,6 @@ A CPaaS for AI integration. Features 5 endpoints, API key authentication, rate l
   <div align="center">
     <img align="center" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=audy21&theme=omni" height="150" alt="Profile Details" />
     &nbsp;&nbsp;
-    <img height="150" align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=audy21&title_color=ff78c4&text_color=e5f7ef&icon_color=526777&hide_border=true&bg_color=181621&langs_count=5" alt="Top Languages" />
+    <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=audy21&layout=compact&title_color=ff78c4&text_color=e5f7ef&icon_color=526777&hide_border=true&bg_color=181621&langs_count=5" height="150" alt="Top Languages" />
   </div>
 </details>
