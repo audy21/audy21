@@ -1,5 +1,5 @@
 # Hi, I'm Audy!
-## A Product Manager & AI Engineer
+## Product Manager & AI Engineer
 
 I build AI systems and manage product execution. I have 5+ years of product management experience. I currently design RAG pipelines, agents, and multimodal applications.
 
@@ -76,6 +76,8 @@ See a RAG query run layer by layer — semantic search, BM25, RRF fusion, cross-
 ## Activity
 
 <p align="left">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=audy21&theme=dark" alt="GitHub stats" width="400" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=audy21&theme=dark" alt="Languages by repo" width="330" />
+  <a href="https://github.com/audy21">
+    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=audy21&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
+    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=audy21&layout=compact&theme=algolia"/>
+  </a>
 </p>
