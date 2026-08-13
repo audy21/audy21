@@ -15,7 +15,7 @@ I introduced Claude Code and MCP skill agents to my previous engineering team. W
 - Designed product language and interaction logic for a CPaaS platform.
 - Ran A/B tests for advertiser onboarding. Achieved a 20 percent lift in task completion for 6000+ users.
 
-## Current Grind~
+## Current Projects
 
 ### [AI Engineer Portfolio](https://github.com/audy21/ai-engineer-portfolio)
 19 custom projects built without tutorials.
@@ -31,6 +31,9 @@ Paste an OpenAPI spec, get a sandbox to test it. Parses endpoints and generates 
 
 ### [RAG Pipeline Observatory](https://github.com/audy21/final-projects/tree/main/rag-observatory)
 See a RAG query run layer by layer — semantic search, BM25, RRF fusion, cross-encoder reranking, then the context it produces and the embedding space it sits in. React frontend, FastAPI backend.
+
+### [Support Copilot](https://github.com/audy21/final-projects/tree/main/support-copilot)
+Knowledge-base support chat that escalates to a human when it's not sure. Confidence-gated answers, streamed via SSE, with feedback tracking and a live analytics dashboard.
 
 ## Core Competencies
 
@@ -54,6 +57,7 @@ See a RAG query run layer by layer — semantic search, BM25, RRF fusion, cross-
 <img src="https://img.shields.io/badge/DeepSeek-4D62B1?style=for-the-badge" alt="DeepSeek" />
 <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" />
 <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
+<img src="https://img.shields.io/badge/SSE-FF6F00?style=for-the-badge" alt="SSE" />
 <br><br>
 
 **Product**<br>
