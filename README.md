@@ -15,7 +15,7 @@ I introduced Claude Code and MCP skill agents to my previous engineering team. W
 - Designed product language and interaction logic for a CPaaS platform.
 - Ran A/B tests for advertiser onboarding. Achieved a 20 percent lift in task completion for 6000+ users.
 
-## Current Projects
+## Current Grind~
 
 ### [AI Engineer Portfolio](https://github.com/audy21/ai-engineer-portfolio)
 19 custom projects built without tutorials.
