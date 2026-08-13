@@ -1,5 +1,5 @@
-# Audi Muhammad Lanta
-## Product Manager & AI Engineer
+# Hi, I'm Audy!
+## A Product Manager & AI Engineer
 
 I build AI systems and manage product execution. I have 5+ years of product management experience. I currently design RAG pipelines, agents, and multimodal applications.
 
@@ -26,6 +26,12 @@ I introduced Claude Code and MCP skill agents to my previous engineering team. W
 ### [AI API Hub](https://github.com/audy21/final-projects)
 A CPaaS for AI integration. Features 5 endpoints, API key authentication, rate limiting, and a Streamlit developer portal.
 
+### [API Sandbox Generator](https://github.com/audy21/final-projects/tree/main/api-sandbox)
+Paste an OpenAPI spec, get a sandbox to test it. Parses endpoints and generates mock responses with $ref resolution.
+
+### [RAG Pipeline Observatory](https://github.com/audy21/final-projects/tree/main/rag-observatory)
+See a RAG query run layer by layer — semantic search, BM25, RRF fusion, cross-encoder reranking, then the context it produces and the embedding space it sits in. React frontend, FastAPI backend.
+
 ## Core Competencies
 
 ### Tools & Stack
@@ -46,6 +52,8 @@ A CPaaS for AI integration. Features 5 endpoints, API key authentication, rate l
 <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
 <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
 <img src="https://img.shields.io/badge/DeepSeek-4D62B1?style=for-the-badge" alt="DeepSeek" />
+<img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" />
+<img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
 <br><br>
 
 **Product**<br>
@@ -65,16 +73,9 @@ A CPaaS for AI integration. Features 5 endpoints, API key authentication, rate l
 - **Email:** [audy20.work@gmail.com](mailto:audy20.work@gmail.com)
 - **LinkedIn:** [linkedin.com/in/audyml](https://linkedin.com/in/audyml)
 
-<details>
-  <summary>
-    <h2>
-      <span>Activity Data</span>
-    </h2>
-  </summary>
+## Activity
 
-  <br>
-
-  <div align="center">
-    <img align="center" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=audy21&theme=omni" height="150" alt="Profile Details" />
-  </div>
-</details>
+<p align="left">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=audy21&theme=dark" alt="GitHub stats" width="400" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=audy21&theme=dark" alt="Languages by repo" width="330" />
+</p>
