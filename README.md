@@ -35,6 +35,9 @@ See a RAG query run layer by layer — semantic search, BM25, RRF fusion, cross-
 ### [Support Copilot](https://github.com/audy21/final-projects/tree/main/support-copilot)
 Knowledge-base support chat that escalates to a human when it's not sure. Confidence-gated answers, streamed via SSE, with feedback tracking and a live analytics dashboard.
 
+### [Analis Data](https://github.com/audy21/final-projects/tree/main/ai-data-analyst)
+Ask a company database questions in plain Indonesian, get SQL back. Schema-aware query generation, auto-charts, history, and JWT login. FastAPI, SQLite, vanilla JavaScript.
+
 ## Core Competencies
 
 ### Tools & Stack
@@ -58,6 +61,9 @@ Knowledge-base support chat that escalates to a human when it's not sure. Confid
 <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" />
 <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
 <img src="https://img.shields.io/badge/SSE-FF6F00?style=for-the-badge" alt="SSE" />
+<img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
+<img src="https://img.shields.io/badge/Chart.js-FF6384?style=for-the-badge&logo=chartdotjs&logoColor=white" alt="Chart.js" />
+<img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT" />
 <br><br>
 
 **Product**<br>
