@@ -81,7 +81,7 @@ Drop invoice files, let AI extract the fields, review only the ones it's unsure 
 <br><br>
 
 ### Certifications
-- **AI Engineering:** AI Engineer for Developers Associate, AI Engineer for Data Scientists Associate.
+- **AI Engineering:** DataCamp AI Engineer for Developers Associate, DataCamp AI Engineer for Data Scientists Associate.
 - **Project Management:** IBM IT PM, IBM PM, GenAI for PMs, Google PM.
 - **Data & AI:** SQL Associate, Data Science Associate, ML.
 - **UX & Writing:** UX Writer, Advanced UX Design.
