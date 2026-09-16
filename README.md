@@ -1,4 +1,4 @@
-# Hi, I'm Audy!
+# Hi! I'm Audy!
 ## Product Manager & AI Engineer
 
 I build AI systems and manage product execution. I have 5+ years of product management experience. I currently design RAG pipelines, agents, and multimodal applications.
@@ -38,6 +38,12 @@ Knowledge-base support chat that escalates to a human when it's not sure. Confid
 ### [Analis Data](https://github.com/audy21/final-projects/tree/main/ai-data-analyst)
 Ask a company database questions in plain Indonesian, get SQL back. Schema-aware query generation, auto-charts, history, and JWT login. FastAPI, SQLite, vanilla JavaScript.
 
+### [AI Data Cleaner](https://github.com/audy21/final-projects/tree/main/ai-data-cleaner)
+Upload a CSV with cleaning instructions in plain English. The AI writes pandas code, the app runs it locally against your data, and you get back a cleaned file with a before/after preview.
+
+### [Invoice Inbox](https://github.com/audy21/final-projects/tree/main/invoice-inbox)
+Drop invoice files, let AI extract the fields, review only the ones it's unsure about. Confidence-gated auto-approval, per-field confidence badges, spend dashboard, and CSV export. FastAPI, SQLite, pypdf, llava, DeepSeek, React.
+
 ## Core Competencies
 
 ### Tools & Stack
@@ -51,6 +57,7 @@ Ask a company database questions in plain Indonesian, get SQL back. Schema-aware
 <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
 <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge" alt="LangChain" />
 <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge" alt="LangGraph" />
+<img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas" />
 <br><br>
 
 **Engineering**<br>
@@ -74,6 +81,7 @@ Ask a company database questions in plain Indonesian, get SQL back. Schema-aware
 <br><br>
 
 ### Certifications
+- **AI Engineering:** AI Engineer for Developers Associate, AI Engineer for Data Scientists Associate.
 - **Project Management:** IBM IT PM, IBM PM, GenAI for PMs, Google PM.
 - **Data & AI:** SQL Associate, Data Science Associate, ML.
 - **UX & Writing:** UX Writer, Advanced UX Design.
