@@ -1,19 +1,24 @@
 # Hi! I'm Audy!
-## Product Manager & AI Engineer
+## AI Analyst & Technical Documentation Specialist
 
-I build AI systems and manage product execution. I have 5+ years of product management experience. I currently design RAG pipelines, agents, and multimodal applications.
+I catch the AI when it's wrong, explain what happened, and fix what caused it. Based in Jakarta, with a background in Product Management. Right now I also write the guides for Discord Nitro.
 
-My engineering teams do not guess what to build. I write clear PRDs. I map ERDs to the final architecture. I design UAT scenarios to catch errors before release.
+I write specs that engineers don't have to ask about. That means PRDs, data models and test scenarios that catch problems before release.
 
 I introduced Claude Code and MCP skill agents to my previous engineering team. We reduced cycle time by 63 percent task-for-task. We delivered an 8-sprint project in 3 sprints.
 
-[PM/PO Portfolio](https://bit.ly/audy-portfolios)
+**[See my portfolio](https://audy-portfolios.lovable.app)**, where you can try the work instead of only reading about it.
 
 ## Proven Impact
 - Shipped a complete booking flow from search to payment in 3 sprints instead of 8.
 - Automated refactoring and UI slicing with MCP and CLI agents.
 - Designed product language and interaction logic for a CPaaS platform.
 - Ran A/B tests for advertiser onboarding. Achieved a 20 percent lift in task completion for 6000+ users.
+
+## Writing
+
+### [Technical writing samples](https://github.com/audy21/technical-writing-2026)
+Guides for n8n, moving from Firebase Auth to Supabase Auth, and the Vercel AI SDK. Independent projects, each with the decisions behind it.
 
 ## Current Projects
 
